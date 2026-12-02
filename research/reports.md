@@ -4,6 +4,10 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-02 | 한국은행 BOK 이슈노트 | [\[제2026-33호\] 우리 경제의 잠재성장률 재추정](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&menuNo=200433) | 대기 |
+| 2026-12-02 | 국가데이터처 보도자료 | [2026년 11월 소비자물가동향](https://www.mods.go.kr/board.es?mid=a10301010000&bid=213&act=view&list_no=448189) | 대기 |
+| 2026-12-01 | 한국은행 BOK 이슈노트 | [\[제2026-32호\] 최근 북한 시장의 물가·환율 급등 배경과 시사점](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&menuNo=200433) | 대기 |
+| 2026-12-01 | 국가데이터처 보도자료 | [2026년 10월 온라인쇼핑동향](https://www.mods.go.kr/board.es?mid=a10301010000&bid=241&act=view&list_no=448176) | 대기 |
 | 2026-11-30 | 국가데이터처 보도자료 | [2026년 10월 산업활동동향](https://www.mods.go.kr/board.es?mid=a10301010000&bid=216&act=view&list_no=448159) | 대기 |
 | 2026-11-29 | 한국은행 BOK 이슈노트 | [\[제2026-31호\] 반도체發 소득개선의 분배 및 지출 파급경로](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067182&menuNo=200433) | 대기 |
 | 2026-11-27 | 자본시장연구원 이슈보고서 | [K-자본시장 정책시리즈 4: 생산적 금융을 위한 증권업 건전성 제도 개선 방향](https://www.kcmi.re.kr/report/report_view?report_no=2366) | 대기 |

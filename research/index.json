@@ -1,4 +1,36 @@
 {
+ "11067301": {
+  "source": "한국은행 BOK 이슈노트",
+  "title": "[제2026-33호] 우리 경제의 잠재성장률 재추정",
+  "date": "2026-12-02",
+  "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&menuNo=200433",
+  "doc": "docs/11067301.md",
+  "evergreen": false
+ },
+ "mods-448189": {
+  "source": "국가데이터처 보도자료",
+  "title": "2026년 11월 소비자물가동향",
+  "date": "2026-12-02",
+  "url": "https://www.mods.go.kr/board.es?mid=a10301010000&bid=213&act=view&list_no=448189",
+  "doc": "docs/mods-448189.md",
+  "evergreen": false
+ },
+ "11067249": {
+  "source": "한국은행 BOK 이슈노트",
+  "title": "[제2026-32호] 최근 북한 시장의 물가·환율 급등 배경과 시사점",
+  "date": "2026-12-01",
+  "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&menuNo=200433",
+  "doc": "docs/11067249.md",
+  "evergreen": false
+ },
+ "mods-448176": {
+  "source": "국가데이터처 보도자료",
+  "title": "2026년 10월 온라인쇼핑동향",
+  "date": "2026-12-01",
+  "url": "https://www.mods.go.kr/board.es?mid=a10301010000&bid=241&act=view&list_no=448176",
+  "doc": "docs/mods-448176.md",
+  "evergreen": false
+ },
  "mods-448159": {
   "source": "국가데이터처 보도자료",
   "title": "2026년 10월 산업활동동향",
