@@ -4,6 +4,8 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-03 | 자본시장연구원 이슈보고서 | [국민연금기금의 외화채권 발행 필요성과 해외 사례](https://www.kcmi.re.kr/report/report_view?report_no=2375) | 대기 |
+| 2026-12-03 | 국가데이터처 보도자료 | [2026년 가계금융복지조사 결과](https://www.mods.go.kr/board.es?mid=a10301010000&bid=215&act=view&list_no=448199) | 대기 |
 | 2026-12-02 | 한국은행 BOK 이슈노트 | [\[제2026-33호\] 우리 경제의 잠재성장률 재추정](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&menuNo=200433) | 대기 |
 | 2026-12-02 | 국가데이터처 보도자료 | [2026년 11월 소비자물가동향](https://www.mods.go.kr/board.es?mid=a10301010000&bid=213&act=view&list_no=448189) | 대기 |
 | 2026-12-01 | 한국은행 BOK 이슈노트 | [\[제2026-32호\] 최근 북한 시장의 물가·환율 급등 배경과 시사점](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067249&menuNo=200433) | 대기 |
