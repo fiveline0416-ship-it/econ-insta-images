@@ -244,7 +244,14 @@ def main():
     end = time.time() + LOOP
     last_pull = 0
     while True:
-        cfg, got = poll(wait=20 if LOOP else 0)
+        try:
+            cfg, got = poll(wait=20 if LOOP else 0)
+        except Exception as e:   # 텔레그램·네트워크 일시 오류(Bad Gateway, 연결 끊김)로 멈추지 않게
+            print(f"⚠️ 텔레그램 확인 중 일시 오류, 15초 뒤 다시: {str(e)[:150]}")
+            if time.time() >= end:
+                break
+            time.sleep(15)
+            continue
         chat_id = cfg.get("chat_id")
         if not chat_id:
             print("ℹ️ 아직 운영자가 등록되지 않았어요. 텔레그램에서 봇에게 /start 를 보내주세요.")
