@@ -4,6 +4,8 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-07 | 자본시장연구원 이슈보고서 | [K-자본시장 정책시리즈 5: 주주 신뢰와 기업 성장을 위한 자본시장 선진화 과제](https://www.kcmi.re.kr/report/report_view?report_no=2376) | 대기 |
+| 2026-12-07 | KDI FOCUS | [근로시간 상한 규제, 어떻게 개선할까?](https://www.kdi.re.kr/research/focusView?pub_no=19347) | 대기 |
 | 2026-12-03 | 자본시장연구원 이슈보고서 | [국민연금기금의 외화채권 발행 필요성과 해외 사례](https://www.kcmi.re.kr/report/report_view?report_no=2375) | 대기 |
 | 2026-12-03 | 국가데이터처 보도자료 | [2026년 가계금융복지조사 결과](https://www.mods.go.kr/board.es?mid=a10301010000&bid=215&act=view&list_no=448199) | 대기 |
 | 2026-12-02 | 한국은행 BOK 이슈노트 | [\[제2026-33호\] 우리 경제의 잠재성장률 재추정](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067301&menuNo=200433) | 대기 |
