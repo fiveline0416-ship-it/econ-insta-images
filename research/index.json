@@ -1,4 +1,12 @@
 {
+ "kcmi-2379": {
+  "source": "자본시장연구원 이슈보고서",
+  "title": "상장리츠의 차입 중심 성장과 주주가치",
+  "date": "2026-12-09",
+  "url": "https://www.kcmi.re.kr/report/report_view?report_no=2379",
+  "doc": "docs/kcmi-2379.md",
+  "evergreen": false
+ },
  "kdi-19347": {
   "source": "KDI FOCUS",
   "title": "근로시간 상한 규제, 어떻게 개선할까?",

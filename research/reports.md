@@ -4,6 +4,7 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-09 | 자본시장연구원 이슈보고서 | [상장리츠의 차입 중심 성장과 주주가치](https://www.kcmi.re.kr/report/report_view?report_no=2379) | 대기 |
 | 2026-12-07 | 자본시장연구원 이슈보고서 | [K-자본시장 정책시리즈 5: 주주 신뢰와 기업 성장을 위한 자본시장 선진화 과제](https://www.kcmi.re.kr/report/report_view?report_no=2376) | 대기 |
 | 2026-12-07 | KDI FOCUS | [근로시간 상한 규제, 어떻게 개선할까?](https://www.kdi.re.kr/research/focusView?pub_no=19347) | 대기 |
 | 2026-12-03 | 자본시장연구원 이슈보고서 | [국민연금기금의 외화채권 발행 필요성과 해외 사례](https://www.kcmi.re.kr/report/report_view?report_no=2375) | 대기 |
