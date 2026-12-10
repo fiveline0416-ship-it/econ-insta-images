@@ -4,6 +4,10 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-10 | 한국은행 BOK 이슈노트 | [\[제2026-34호\] 기업저축 관점에서 본 최근 경상수지 흑자 평가](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067656&menuNo=200433) | 대기 |
+| 2026-12-10 | 자본시장연구원 이슈보고서 | [자산재평가의 경제적 의미 – 자산가치 정보의 유용성과 한계](https://www.kcmi.re.kr/report/report_view?report_no=2382) | 대기 |
+| 2026-12-10 | 국가데이터처 보도자료 | [장래인구추계: 2025~2075년](https://www.mods.go.kr/board.es?mid=a10301010000&bid=207&act=view&list_no=448251) | 대기 |
+| 2026-12-10 | KIEP 세계경제 포커스 | [EU 하이브리드차 세이프가드의 주요 내용과 시사점](https://www.kiep.go.kr/gallery.es?mid=a10102030000&bid=0004&act=view&list_no=12726) | 대기 |
 | 2026-12-09 | 자본시장연구원 이슈보고서 | [상장리츠의 차입 중심 성장과 주주가치](https://www.kcmi.re.kr/report/report_view?report_no=2379) | 대기 |
 | 2026-12-07 | 자본시장연구원 이슈보고서 | [K-자본시장 정책시리즈 5: 주주 신뢰와 기업 성장을 위한 자본시장 선진화 과제](https://www.kcmi.re.kr/report/report_view?report_no=2376) | 대기 |
 | 2026-12-07 | KDI FOCUS | [근로시간 상한 규제, 어떻게 개선할까?](https://www.kdi.re.kr/research/focusView?pub_no=19347) | 대기 |
