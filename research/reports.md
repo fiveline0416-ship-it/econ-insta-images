@@ -4,6 +4,8 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-11 | 한국은행 BOK 이슈노트 | [\[제2026-35호\] 국내 AI 공급망: 반도체 집중과 응용 부문의 확대](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067666&menuNo=200433) | 대기 |
+| 2026-12-11 | 자본시장연구원 이슈보고서 | [K-자본시장 정책시리즈 6: 생산적 금융을 위한 금융세제 개선 방향](https://www.kcmi.re.kr/report/report_view?report_no=2383) | 대기 |
 | 2026-12-10 | 한국은행 BOK 이슈노트 | [\[제2026-34호\] 기업저축 관점에서 본 최근 경상수지 흑자 평가](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067656&menuNo=200433) | 대기 |
 | 2026-12-10 | 자본시장연구원 이슈보고서 | [자산재평가의 경제적 의미 – 자산가치 정보의 유용성과 한계](https://www.kcmi.re.kr/report/report_view?report_no=2382) | 대기 |
 | 2026-12-10 | 국가데이터처 보도자료 | [장래인구추계: 2025~2075년](https://www.mods.go.kr/board.es?mid=a10301010000&bid=207&act=view&list_no=448251) | 대기 |
