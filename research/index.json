@@ -2,9 +2,33 @@
  "kiep-12747": {
   "source": "KIEP 세계경제 포커스",
   "title": "미국 AI 투자 확대에 따른 재무건전성 우려와 시사점",
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "url": "https://www.kiep.go.kr/gallery.es?mid=a10102030000&bid=0004&act=view&list_no=12747",
   "doc": "docs/kiep-12747.md",
+  "evergreen": false
+ },
+ "11067826": {
+  "source": "한국은행 BOK 이슈노트",
+  "title": "[제2026-37호] 수요·공급 복합충격시 물가동학의 특징과 시사점",
+  "date": "2026-12-15",
+  "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067826&menuNo=200433",
+  "doc": "docs/11067826.md",
+  "evergreen": false
+ },
+ "11067824": {
+  "source": "한국은행 BOK 이슈노트",
+  "title": "[제2026-36호] 미시자료를 이용한 기업의 가격조정행태 변화 분석",
+  "date": "2026-12-15",
+  "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067824&menuNo=200433",
+  "doc": "docs/11067824.md",
+  "evergreen": false
+ },
+ "kdi-19263": {
+  "source": "KDI FOCUS",
+  "title": "지역특화산업 지원정책의 성과 평가와 정책방향",
+  "date": "2026-12-15",
+  "url": "https://www.kdi.re.kr/research/focusView?pub_no=19263",
+  "doc": "docs/kdi-19263.md",
   "evergreen": false
  },
  "kcmi-2384": {
@@ -73,7 +97,7 @@
  },
  "kdi-19347": {
   "source": "KDI FOCUS",
-  "title": "근로시간 상한 규제, 어떻게 개선할까?",
+  "title": "근로시간 상한규제, 어떻게 개선할까?",
   "date": "2026-12-07",
   "url": "https://www.kdi.re.kr/research/focusView?pub_no=19347",
   "doc": "docs/kdi-19347.md",

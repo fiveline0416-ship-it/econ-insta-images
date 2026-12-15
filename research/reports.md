@@ -4,6 +4,9 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-15 | 한국은행 BOK 이슈노트 | [\[제2026-37호\] 수요·공급 복합충격시 물가동학의 특징과 시사점](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067826&menuNo=200433) | 대기 |
+| 2026-12-15 | 한국은행 BOK 이슈노트 | [\[제2026-36호\] 미시자료를 이용한 기업의 가격조정행태 변화 분석](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067824&menuNo=200433) | 대기 |
+| 2026-12-15 | KDI FOCUS | [지역특화산업 지원정책의 성과 평가와 정책방향](https://www.kdi.re.kr/research/focusView?pub_no=19263) | 대기 |
 | 2026-12-14 | 자본시장연구원 이슈보고서 | [K-자본시장 정책시리즈 7: 주식 토큰화의 확산과 정책적 시사점](https://www.kcmi.re.kr/report/report_view?report_no=2384) | 대기 |
 | 2026-12-14 | KIEP 세계경제 포커스 | [미국 AI 투자 확대에 따른 재무건전성 우려와 시사점](https://www.kiep.go.kr/gallery.es?mid=a10102030000&bid=0004&act=view&list_no=12747) | 대기 |
 | 2026-12-11 | 한국은행 BOK 이슈노트 | [\[제2026-35호\] 국내 AI 공급망: 반도체 집중과 응용 부문의 확대](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067666&menuNo=200433) | 대기 |
