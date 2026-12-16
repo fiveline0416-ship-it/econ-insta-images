@@ -1,4 +1,12 @@
 {
+ "mods-448328": {
+  "source": "국가데이터처 보도자료",
+  "title": "2026년 11월 고용동향",
+  "date": "2026-12-16",
+  "url": "https://www.mods.go.kr/board.es?mid=a10301010000&bid=210&act=view&list_no=448328",
+  "doc": "docs/mods-448328.md",
+  "evergreen": false
+ },
  "kiep-12747": {
   "source": "KIEP 세계경제 포커스",
   "title": "미국 AI 투자 확대에 따른 재무건전성 우려와 시사점",
