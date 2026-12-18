@@ -4,6 +4,7 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-18 | 자본시장연구원 이슈보고서 | [금융 AI 위험과 규율 체계의 국제 비교 및 보완 방안: 언어모형을 통한 분석](https://www.kcmi.re.kr/report/report_view?report_no=2386) | 대기 |
 | 2026-12-17 | 한국은행 BOK 이슈노트 | [\[제2026-38호\] 폭염의 비용을 누가 치르는가: 고용형태별 노동시장 영향 분석](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067905&menuNo=200433) | 대기 |
 | 2026-12-16 | 국가데이터처 보도자료 | [2026년 11월 고용동향](https://www.mods.go.kr/board.es?mid=a10301010000&bid=210&act=view&list_no=448328) | 대기 |
 | 2026-12-15 | 한국은행 BOK 이슈노트 | [\[제2026-37호\] 수요·공급 복합충격시 물가동학의 특징과 시사점](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067826&menuNo=200433) | 대기 |
