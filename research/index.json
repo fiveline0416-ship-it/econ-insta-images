@@ -1,4 +1,20 @@
 {
+ "11068063": {
+  "source": "한국은행 BOK 이슈노트",
+  "title": "[제2026-40호] 기업 대차대조표를 통한 금리상승의 파급효과: 재무영향과 실물·금융 반응을 중심으로",
+  "date": "2026-12-22",
+  "url": "https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11068063&menuNo=200433",
+  "doc": "docs/11068063.md",
+  "evergreen": false
+ },
+ "kdi-19383": {
+  "source": "KDI FOCUS",
+  "title": "우리나라 녹색채권의 그리니엄 분석 및 정책 시사점",
+  "date": "2026-12-22",
+  "url": "https://www.kdi.re.kr/research/focusView?pub_no=19383",
+  "doc": "docs/kdi-19383.md",
+  "evergreen": false
+ },
  "11067966": {
   "source": "한국은행 BOK 이슈노트",
   "title": "[제2026-39호] 정책시계를 고려한 인플레이션 안정화 경로 점검",
