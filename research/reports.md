@@ -4,6 +4,7 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-23 | 자본시장연구원 이슈보고서 | [전략산업 벤처투자의 한미 비교와 중ㆍ후기 자금조달 과제](https://www.kcmi.re.kr/report/report_view?report_no=2387) | 대기 |
 | 2026-12-22 | 한국은행 BOK 이슈노트 | [\[제2026-40호\] 기업 대차대조표를 통한 금리상승의 파급효과: 재무영향과 실물·금융 반응을 중심으로](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11068063&menuNo=200433) | 대기 |
 | 2026-12-22 | KDI FOCUS | [우리나라 녹색채권의 그리니엄 분석 및 정책 시사점](https://www.kdi.re.kr/research/focusView?pub_no=19383) | 대기 |
 | 2026-12-20 | 한국은행 BOK 이슈노트 | [\[제2026-39호\] 정책시계를 고려한 인플레이션 안정화 경로 점검](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11067966&menuNo=200433) | 대기 |
