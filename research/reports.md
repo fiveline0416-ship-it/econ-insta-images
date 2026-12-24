@@ -4,6 +4,9 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-24 | 자본시장연구원 이슈보고서 | [K-자본시장 정책시리즈 8: 국내 증권사의 아시아 탑티어(Top-tier) 도약: 역내 거점 통합과 구조 전환 방향](https://www.kcmi.re.kr/report/report_view?report_no=2389) | 대기 |
+| 2026-12-23 | 국가데이터처 보도자료 | [2026년 10월 인구동향(출생, 사망, 혼인, 이혼)](https://www.mods.go.kr/board.es?mid=a10301010000&bid=204&act=view&list_no=448427) | 대기 |
+| 2026-12-21 | 국가데이터처 보도자료 | [2017~2024년 소득이동통계 청년층 노동시장 이행기 분석 결과](https://www.mods.go.kr/board.es?mid=a10301010000&bid=0067&act=view&list_no=448394) | 대기 |
 | 2026-12-23 | 자본시장연구원 이슈보고서 | [전략산업 벤처투자의 한미 비교와 중ㆍ후기 자금조달 과제](https://www.kcmi.re.kr/report/report_view?report_no=2387) | 대기 |
 | 2026-12-22 | 한국은행 BOK 이슈노트 | [\[제2026-40호\] 기업 대차대조표를 통한 금리상승의 파급효과: 재무영향과 실물·금융 반응을 중심으로](https://www.bok.or.kr/portal/bbs/P0002353/view.do?nttId=11068063&menuNo=200433) | 대기 |
 | 2026-12-22 | KDI FOCUS | [우리나라 녹색채권의 그리니엄 분석 및 정책 시사점](https://www.kdi.re.kr/research/focusView?pub_no=19383) | 대기 |

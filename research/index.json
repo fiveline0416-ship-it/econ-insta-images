@@ -1,10 +1,26 @@
 {
+ "kcmi-2389": {
+  "source": "자본시장연구원 이슈보고서",
+  "title": "K-자본시장 정책시리즈 8: 국내 증권사의 아시아 탑티어(Top-tier) 도약: 역내 거점 통합과 구조 전환 방향",
+  "date": "2026-12-24",
+  "url": "https://www.kcmi.re.kr/report/report_view?report_no=2389",
+  "doc": "docs/kcmi-2389.md",
+  "evergreen": false
+ },
  "kcmi-2387": {
   "source": "자본시장연구원 이슈보고서",
   "title": "전략산업 벤처투자의 한미 비교와 중ㆍ후기 자금조달 과제",
   "date": "2026-12-23",
   "url": "https://www.kcmi.re.kr/report/report_view?report_no=2387",
   "doc": "docs/kcmi-2387.md",
+  "evergreen": false
+ },
+ "mods-448427": {
+  "source": "국가데이터처 보도자료",
+  "title": "2026년 10월 인구동향(출생, 사망, 혼인, 이혼)",
+  "date": "2026-12-23",
+  "url": "https://www.mods.go.kr/board.es?mid=a10301010000&bid=204&act=view&list_no=448427",
+  "doc": "docs/mods-448427.md",
   "evergreen": false
  },
  "11068063": {
@@ -21,6 +37,14 @@
   "date": "2026-12-22",
   "url": "https://www.kdi.re.kr/research/focusView?pub_no=19383",
   "doc": "docs/kdi-19383.md",
+  "evergreen": false
+ },
+ "mods-448394": {
+  "source": "국가데이터처 보도자료",
+  "title": "2017~2024년 소득이동통계 청년층 노동시장 이행기 분석 결과",
+  "date": "2026-12-21",
+  "url": "https://www.mods.go.kr/board.es?mid=a10301010000&bid=0067&act=view&list_no=448394",
+  "doc": "docs/mods-448394.md",
   "evergreen": false
  },
  "11067966": {
