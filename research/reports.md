@@ -4,6 +4,7 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-28 | 자본시장연구원 이슈보고서 | [단기 국고채 도입 필요성과 정책과제](https://www.kcmi.re.kr/report/report_view?report_no=2390) | 대기 |
 | 2026-12-24 | 자본시장연구원 이슈보고서 | [K-자본시장 정책시리즈 8: 국내 증권사의 아시아 탑티어(Top-tier) 도약: 역내 거점 통합과 구조 전환 방향](https://www.kcmi.re.kr/report/report_view?report_no=2389) | 대기 |
 | 2026-12-23 | 국가데이터처 보도자료 | [2026년 10월 인구동향(출생, 사망, 혼인, 이혼)](https://www.mods.go.kr/board.es?mid=a10301010000&bid=204&act=view&list_no=448427) | 대기 |
 | 2026-12-21 | 국가데이터처 보도자료 | [2017~2024년 소득이동통계 청년층 노동시장 이행기 분석 결과](https://www.mods.go.kr/board.es?mid=a10301010000&bid=0067&act=view&list_no=448394) | 대기 |
