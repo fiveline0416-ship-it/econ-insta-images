@@ -4,6 +4,11 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-30 | 국가데이터처 보도자료 | [2026년 11월 산업활동동향](https://www.mods.go.kr/board.es?mid=a10301010000&bid=216&act=view&list_no=448740) | 대기 |
+| 2026-12-29 | KIEP 세계경제 포커스 | [제10차 WTO 무역을 위한 원조(AfT) 글로벌 리뷰의 주요 결과와 시사점](https://www.kiep.go.kr/gallery.es?mid=a10102030000&bid=0004&act=view&list_no=12787) | 대기 |
+| 2026-12-29 | KIEP 세계경제 포커스 | [러시아 북극 전략 개편의 주요 내용과 시사점](https://www.kiep.go.kr/gallery.es?mid=a10102030000&bid=0004&act=view&list_no=12786) | 대기 |
+| 2026-12-28 | KIEP 세계경제 포커스 | [일본의 AZEC 2.0 추진과 시사점](https://www.kiep.go.kr/gallery.es?mid=a10102030000&bid=0004&act=view&list_no=12784) | 대기 |
+| 2026-12-28 | KIEP 세계경제 포커스 | [몽골의 온실가스 국제감축사업 추진 여건과 주요국의 협력 동향](https://www.kiep.go.kr/gallery.es?mid=a10102030000&bid=0004&act=view&list_no=12783) | 대기 |
 | 2026-12-29 | 자본시장연구원 이슈보고서 | [기업가치 제고 계획 공시의 정보효과 분석](https://www.kcmi.re.kr/report/report_view?report_no=2391) | 대기 |
 | 2026-12-28 | 자본시장연구원 이슈보고서 | [단기 국고채 도입 필요성과 정책과제](https://www.kcmi.re.kr/report/report_view?report_no=2390) | 대기 |
 | 2026-12-24 | 자본시장연구원 이슈보고서 | [K-자본시장 정책시리즈 8: 국내 증권사의 아시아 탑티어(Top-tier) 도약: 역내 거점 통합과 구조 전환 방향](https://www.kcmi.re.kr/report/report_view?report_no=2389) | 대기 |
