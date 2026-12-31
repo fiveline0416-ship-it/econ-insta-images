@@ -4,6 +4,7 @@
 
 | 발간일 | 기관 | 제목 | 상태 |
 |---|---|---|---|
+| 2026-12-31 | 국가데이터처 보도자료 | [2026년 12월 및 연간 소비자물가동향](https://www.mods.go.kr/board.es?mid=a10301010000&bid=213&act=view&list_no=448762) | 대기 |
 | 2026-12-30 | 국가데이터처 보도자료 | [2026년 11월 산업활동동향](https://www.mods.go.kr/board.es?mid=a10301010000&bid=216&act=view&list_no=448740) | 대기 |
 | 2026-12-29 | KIEP 세계경제 포커스 | [제10차 WTO 무역을 위한 원조(AfT) 글로벌 리뷰의 주요 결과와 시사점](https://www.kiep.go.kr/gallery.es?mid=a10102030000&bid=0004&act=view&list_no=12787) | 대기 |
 | 2026-12-29 | KIEP 세계경제 포커스 | [러시아 북극 전략 개편의 주요 내용과 시사점](https://www.kiep.go.kr/gallery.es?mid=a10102030000&bid=0004&act=view&list_no=12786) | 대기 |
